@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사과 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🍎 사과 매칭 게임</h1>
+            <div class="score-display">
+                <div class="score">점수: <span id="score">0</span></div>
+            </div>
+        </div>
+        
+        <div class="game-board" id="gameBoard">
+            <!-- 8x8 그리드가 여기에 동적으로 생성됩니다 -->
+        </div>
+        
+        <div class="game-info">
+            <p>두 사과를 클릭하여 합이 9가 되면 점수를 획득하세요!</p>
+            <p class="selected-info">선택된 사과: <span id="selectedCount">0</span>개</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
